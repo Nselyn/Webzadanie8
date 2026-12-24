@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Задание 8 — Форма обратной связи</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="feedback.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Обратная связь</h1>
+    </header>
+
+    <main class="container">
+        <p>Есть вопрос или предложение? Напишите нам.</p>
+        <button type="button" id="open-button" class="button">
+            Написать нам
+        </button>
+    </main>
+
+    <footer class="site-footer">
+        <p>(c) Кучма Валерия</p>
+    </footer>
+
+    <dialog id="popup" class="popup" aria-labelledby="popup-title">
+        <form id="feedback-form" class="feedback-form"
+              action="https://formcarry.com/s/wlZPgjNrNTt" method="post">
+            <div class="form-head">
+                <h2 id="popup-title">Обратная связь</h2>
+                <button type="button" id="close-button" class="close"
+                        aria-label="Закрыть">&times;</button>
+            </div>
+
+            <div class="field">
+                <label for="name">ФИО</label>
+                <input type="text" id="name" name="name"
+                       autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone"
+                       autocomplete="tel" required>
+            </div>
+
+            <div class="field">
+                <label for="organization">Организация</label>
+                <input type="text" id="organization" name="organization"
+                       autocomplete="organization">
+            </div>
+
+            <div class="field">
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="2"
+                          required></textarea>
+            </div>
+
+            <label class="consent">
+                <input type="checkbox" id="consent" name="consent" required>
+                Я согласен(на) с политикой обработки персональных данных
+            </label>
+
+            <p id="status" class="status" role="status"></p>
+
+            <button type="submit" id="submit-button" class="button">
+                Отправить
+            </button>
+        </form>
+    </dialog>
+
+</body>
+</html>
